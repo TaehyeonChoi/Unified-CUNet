@@ -1,6 +1,6 @@
 # Unified-CUNet
 
-Official implementation of **"Unified-CUNet: A transformer-based framework for surface-aware point cloud compression and upsampling"**, published in *PLOS ONE* (2026).
+Official implementation of **"Unified-CUNet: A transformer-based framework for surface-aware point cloud compression and upsampling"** (2026).
 
 Unified-CUNet integrates point cloud compression and upsampling into a single transformer-based architecture. Conventional pipelines treat the two tasks independently, so information needed for high-quality upsampling is discarded during compression and errors introduced by compression are amplified afterwards. Unified-CUNet shares a feature extractor and four transformer blocks across both stages, which preserves feature continuity through the pipeline and removes the separate Farthest Point Sampling (FPS) preprocessing step that sequential baselines require.
 
@@ -178,15 +178,6 @@ Six metrics are reported. Chamfer Distance, Hausdorff Distance, Point-to-Surface
 
 ## Citation
 
-```bibtex
-@article{choi2026unifiedcunet,
-  author  = {Choi, Taehyeon and Park, Jinwan},
-  title   = {Unified-CUNet: A transformer-based framework for surface-aware point cloud compression and upsampling},
-  journal = {PLOS ONE},
-  year    = {2026},
-  doi     = {10.1371/journal.pone.0363249}
-}
-```
 
 ## License
 
